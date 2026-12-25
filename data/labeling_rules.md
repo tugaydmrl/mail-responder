@@ -9,6 +9,7 @@ urgency için 3 değerimiz vardır. Urgency değerini belirlerken sorulacak en �
 - Eğer müşteri verilen geç yanıttan etkilenmiyorsa low urgency'dir. Örnek low urgency: müşteri sitenin mobil görünümüyle ilgili bir geri bildirim vermiş (advice kategorisi). Bu e-postaya geç yanıt vermek müşteri için hiçbir sorun yaratmaz.
 - Eğer müşteri verilen geç yanıttan dolayı bekliyor ama bir kayıp yaşamıyorsa medium'dur. Örneğin: Müşteri harcamalarını kontrol edebilmek adına kendisinde aslında sipariş sırasında iletilen ama daha sonra kaybettiği faturanın bir kopyasını istiyor.
   Eğer bir istek potansiyel high olmasına rağmen müşteri gerekçe belirtmediyse medium olarak işaretlenir. Örneğin hiçbir gerekçe sunulmadan fatura istendi. Bunu yasal bir kullanım amacıyla isteseydi high olurdu ama belki de üstteki örnektekine benzer amaçla istedi. Gerekçe belirtilmediği için medium olarak işaretleriz.
+  Müşterinin kaybı olmasa bile şirket için potansiyel bir kazanç varsa da medium'dur. Örneğin: iş birliği veya toplu alım teklifi.
 - Eğer müşteri verilen geç yanıttan dolayı herhangi bir mağduriyet yaşarsa high'dır. Örneğin: müşterinin kartından 1'den fazla ödeme alınması, kargonun ulaşmaması sebebiyle sipariş iptal talebi, kargonun/ürünün bozuk/kırık/hasarlı ulaşması.
   Not: Süre kısıtı neticesinde mağduriyet yaratacak durumlar da high urgency'dir. Örneğin ürünün kargoya verilmesi öncesinde adres güncellemesinin yapılmasının istenmesi gibi bir durum eğer ürün kargoya verilene kadar çözülmezse mağduriyet yaratacaktır. Dolayısıyla high olmalıdır.
 
@@ -28,6 +29,7 @@ needs_human değeri e-postadaki isteğin herhangi bir karar veya işlem gerektir
 - advice: hem müşteriden süreçler/site adına gelen öneriler hem de müşteriden bizden istediği öneriler bu kategoridedir. (örn websitesiyle alakalı responsive geri bildirimi, müşterinin sipariş süreciyle ilgili bizden almak istediği herhangi bir tavsiye vb.)
 - stock: stok durumuyla ilgili herhangi bir e-posta bu kategoridedir. (stoklar ne zaman yenilenir, stokta gözüküyor ama sipariş veremiyorum, sipariş verdim ama stokta olmadığı söyleniyor)
 - other: üstteki herhangi bir kategoriye uymayan e-posta other kategorisindedir.
+  Not: Müşteri hiçbir şey istemeden yalnızca teşekkür ediyorsa, kargo gibi başka bir konudan bahsetse bile e-posta other kategorisindedir. Bu kural kategori öncelik sırasından önce gelir.
 
 ## order_number değeri
 

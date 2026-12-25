@@ -113,7 +113,7 @@
     "id": 12,
     "text": "60277 nolu siparişim bugün geldi, paketleme çok özenliydi elinize sağlık teşekkürler",
     "expected": {
-      "category": "shipping",
+      "category": "other",
       "urgency": "low",
       "order_number": "60277",
       "needs_human": false
