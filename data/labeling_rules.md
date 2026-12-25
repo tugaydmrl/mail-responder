@@ -29,13 +29,17 @@ needs_human değeri e-postadaki isteğin herhangi bir karar veya işlem gerektir
 - stock: stok durumuyla ilgili herhangi bir e-posta bu kategoridedir. (stoklar ne zaman yenilenir, stokta gözüküyor ama sipariş veremiyorum, sipariş verdim ama stokta olmadığı söyleniyor)
 - other: üstteki herhangi bir kategoriye uymayan e-posta other kategorisindedir.
 
+## order_number değeri
+
+- E-postada yazan sipariş numarasıdır. E-postada sipariş numarası yoksa null'dur.
+
 ## Varsayılanlar ve emin olunmama durumları
 
 Şirketimizde bazı geçerli kurallar vardır. Yukardaki değerlendirmelerde bu kurallar göz önünde bulundurulmalıdır;
 
-- Sipariş faturaları 90 gün boyunca sunucularımızda saklanır. 90 günden daha eski siparişlerin faturaları için yasal mercilerde sorgulama gerekir.
+- Sipariş faturaları 90 gün boyunca sunucularımızda saklanır. 90 günden daha eski siparişlerin faturaları için yasal mercilerde sorgulama gerekir. Bu iletişimi bir insanın kurması gerektiği için needs_human true'dur.
 - Stok yenilenme bilgisine dair tarih sistemde bulunmaz. Herhangi bir ürünün tekrar ne zaman stoklara geleceği tedarikçi tarafından teyit edilmelidir.
 - Herhangi bir sebeple urgency belirlenemeyen bir e-posta high olarak sınıflandırılmalı ve needs_human true yapılarak bir yetkiliye devredilmelidir.
 - Herhangi bir sebeple needs_human değerine karar verilemeyen bir e-postanın needs_human değeri true olarak işaretlenmelidir.
-- Bir sipariş numarası gerektirmesine rağmen sipariş numarası iletilmeyen e-postaların needs_human değeri false olarak işaretlenmeli ve "Size yardımcı olabilmemiz adına lütfen sipariş numaranızı iletebilir misiniz?" tarzında bir yanıt gönderilmelidir.
+- Bir sipariş numarası gerektirmesine rağmen sipariş numarası iletilmeyen e-postaların needs_human değeri, istek bir karar veya işlem gerektirse bile (örneğin fazla çekim) false olarak işaretlenmeli ve "Size yardımcı olabilmemiz adına lütfen sipariş numaranızı iletebilir misiniz?" tarzında bir yanıt gönderilmelidir.
 - Bir e-posta birden fazla kategoriye uyuyorsa daha yüksek öncelikli kategoriye aittir. Kategori öncelik sırası: billing > shipping > returns > stock > advice > other şeklindedir.
