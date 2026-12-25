@@ -1,0 +1,27 @@
+import time
+
+from mail_responder.classify_email import classify_email
+from mail_responder.load_labeled_emails import load_labeled_emails
+
+
+def evaluate_classifier() -> None:
+    mails = load_labeled_emails()
+    correct = {"category": 0, "urgency": 0, "needs_human": 0, "order_number": 0}
+
+    for mail in mails:
+        actual = classify_email(mail.text)
+        for key in correct:
+            if getattr(actual, key) == getattr(mail.expected, key):
+                correct[key] += 1
+        if actual == mail.expected:
+            print(f"Correctly classified: {mail.id}")
+        else:
+            print(
+                f"Wrongly classified: {mail.id}. Expected: {mail.expected}, Actual: {actual}"
+            )
+
+        time.sleep(12)
+    for field, count in correct.items():
+        print(
+            f"{field}: {count}/{len(mails)} correct, accuracy: {count / len(mails):.0%}"
+        )
