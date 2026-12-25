@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "text": "kargom 5 gündür gelmedi, sipariş no 48213, artık iptal edin!!",
+    "expected": {
+      "category": "shipping",
+      "urgency": "high",
+      "order_number": "48213",
+      "needs_human": true
+    }
+  }
+]
