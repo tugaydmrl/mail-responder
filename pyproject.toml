@@ -5,7 +5,7 @@ description = "Classifies Turkish customer support emails"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "anthropic>=2.25.0",
+    "groq>=1.7.0",
     "pydantic>=2.14.4",
 ]
 
