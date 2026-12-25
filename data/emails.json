@@ -8,5 +8,55 @@
       "order_number": "48213",
       "needs_human": true
     }
+  },
+  {
+    "id": 2,
+    "text": "son siparişimde aynı ödeme tam 3 kez çekilmiş! ay sonunu nasıl getiricem ben?? acil iade istiyorum, sipari no 16260",
+    "expected": {
+      "category": "billing",
+      "urgency": "high",
+      "order_number": "16260",
+      "needs_human": true
+    }
+  },
+  {
+    "id": 3,
+    "text": "kargom nerede? siparş numaram 77123",
+    "expected": {
+      "category": "shipping",
+      "urgency": "medium",
+      "order_number": "77123",
+      "needs_human": false
+    }
+  },
+  {
+    "id": 4,
+    "text": "ps5 dualshock stoklara ne zaman gelir?",
+    "expected": {
+      "category": "stock",
+      "urgency": "low",
+      "order_number": null,
+      "needs_human": true
+    }
+  },
+  {
+    "id": 5,
+    "text": "aldığım keklerin son kullanma tarihi geçmiş, iade etmek istiyorum. sipariş numaram 99231",
+    "expected": {
+      "category": "returns",
+      "urgency": "high",
+      "order_number": "99231",
+      "needs_human": true
+    }
+  },
+  {
+    "id": 6,
+    "text": "91823 numaralı siaprişimin faturasını gönderir msiniz?",
+    "expected": {
+      "category": "billing",
+      "urgency": "medium",
+      "order_number": "91823",
+      "needs_human": false
+    }
   }
 ]
