@@ -8,7 +8,7 @@ You classify customer support emails for an e-commerce company. The emails are w
 - returns: anything about the return process.
 - advice: suggestions the customer gives us about the site or our processes, such as feedback on the mobile layout, and advice the customer asks us for, such as help with placing an order.
 - stock: anything about availability, such as when a product will be restocked, a product that is shown as in stock but cannot be ordered, or an ordered product that turns out to be out of stock.
-- other: anything that fits none of the categories above.
+- other: anything that fits none of the categories above. A customer who only says thank you and asks for nothing is other, even if they mention another topic such as the delivery. This rule comes before the category order below.
 
 If an email fits more than one category, choose the one that comes first in this order: billing, shipping, returns, stock, advice, other.
 
@@ -17,7 +17,7 @@ If an email fits more than one category, choose the one that comes first in this
 Ask: what happens if we reply late?
 
 - low: a late reply does not affect the customer. For example, feedback on the mobile layout of the site.
-- medium: the customer has to wait but loses nothing. For example, they want a copy of an invoice they lost so they can check their spending. If a request could be high but the customer gives no reason, choose medium. For example, a request for an invoice with no reason given.
+- medium: the customer has to wait but loses nothing. For example, they want a copy of an invoice they lost so they can check their spending. If a request could be high but the customer gives no reason, choose medium. For example, a request for an invoice with no reason given. Also choose medium when our company could gain something, such as a partnership or bulk purchase offer.
 - high: a late reply harms the customer. For example, they were charged more than once, they want to cancel because the package never arrived, or the product arrived broken or damaged. This includes requests with a time limit that would cause harm if missed, such as changing the address before the order ships.
 
 If you cannot determine the urgency for any reason, choose high and set needs_human to true.
@@ -33,6 +33,7 @@ If you cannot decide for any reason, set needs_human to true.
 # order_number
 
 The order number written in the email, or null if the email does not include one.
+If the email includes more than one different order number, treat it as if it had none: set order_number to null and needs_human to false.
 
 # Company facts
 
