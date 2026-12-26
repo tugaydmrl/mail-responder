@@ -12,6 +12,7 @@ dependencies = [
 [project.scripts]
 classify = "mail_responder.cli:main"
 evaluate = "mail_responder.evaluate_classifier:evaluate_classifier"
+check-consistency = "mail_responder.check_consistency:check_consistency"
 
 [build-system]
 requires = ["uv_build>=0.11.23,<0.12"]
