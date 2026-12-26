@@ -198,5 +198,55 @@
       "order_number": null,
       "needs_human": true
     }
+  },
+  {
+    "id": 21,
+    "text": "sipariş tutarının 1.5 katı ödeme çekmişsiniz?!",
+    "expected": {
+      "category": "billing",
+      "urgency": "high",
+      "order_number": null,
+      "needs_human": false
+    }
+  },
+  {
+    "id": 22,
+    "text": "5 ay önce bir ürün aldım, faturayı kaybettim. tekrar gönderebilir misiniz? sipariş no 18532",
+    "expected": {
+      "category": "billing",
+      "urgency": "medium",
+      "order_number": "18532",
+      "needs_human": true
+    }
+  },
+  {
+    "id": 23,
+    "text": "sipariş no 23951 olan ürünüm bana ulaşmadı. yardımcı olur musunuz? sipariş no 29351",
+    "expected": {
+      "category": "shipping",
+      "urgency": "medium",
+      "order_number": null,
+      "needs_human": false
+    }
+  },
+  {
+    "id": 24,
+    "text": "normalde memnun olmamama rağmen yine sizden sipariş verdim, yine boş kutu gönderdiniz. harika, bravo size",
+    "expected": {
+      "category": "shipping",
+      "urgency": "high",
+      "order_number": null,
+      "needs_human": false
+    }
+  },
+  {
+    "id": 25,
+    "text": "kardeşim dalga mı geçiyorsunuz??? sizden iphone 18 pro max aldım gelen kargonun içinden hıyar çıktı sadece hıyar! ya çözün ya da sizi şikayet edicem. sipariş numaram 21231. bu nedir arkadaş ya",
+    "expected": {
+      "category": "shipping",
+      "urgency": "high",
+      "order_number": "21231",
+      "needs_human": true
+    }
   }
 ]

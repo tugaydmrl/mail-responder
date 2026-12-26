@@ -34,6 +34,7 @@ needs_human değeri e-postadaki isteğin herhangi bir karar veya işlem gerektir
 ## order_number değeri
 
 - E-postada yazan sipariş numarasıdır. E-postada sipariş numarası yoksa null'dur.
+- Sipariş numarası yalnızca 1 adet olmalıdır. Eğer 1'den fazla farklı sipariş numarası iletildiyse hiç yokmuş gibi işlem yapılır. needs_human false olur ve müşteriye "Lütfen sorun yaşadığınız sipariş numarasını tek 1 kez ve doğru şekilde iletiniz." gibi bir yanıt verilir. Aynı sipariş numarasının tekrarı soruna yol açmaz.
 
 ## Varsayılanlar ve emin olunmama durumları
 
