@@ -1,7 +1,9 @@
 import time
 
 from mail_responder.classify_email import classify_email
+from mail_responder.evaluation_result import EvaluationResult
 from mail_responder.load_labeled_emails import load_labeled_emails
+from mail_responder.save_evaluation_result import save_evaluation_result
 
 
 def evaluate_classifier() -> None:
@@ -19,6 +21,8 @@ def evaluate_classifier() -> None:
             print(
                 f"Wrongly classified: {mail.id}. Expected: {mail.expected}, Actual: {actual}"
             )
+
+        save_evaluation_result(EvaluationResult(id=mail.id, actual=actual))
 
         time.sleep(12)
     for field, count in correct.items():
