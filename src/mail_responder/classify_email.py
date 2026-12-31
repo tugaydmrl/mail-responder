@@ -9,6 +9,7 @@ def classify_email(email_text: str) -> EmailClassification:
     try:
         response = client.chat.completions.create(
             model="openai/gpt-oss-120b",
+            temperature=0,
             messages=[
                 {"role": "system", "content": CLASSIFICATION_PROMPT},
                 {"role": "user", "content": email_text},
