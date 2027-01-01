@@ -18,7 +18,7 @@ Ask: what happens if we reply late?
 
 - low: a late reply does not affect the customer. For example, feedback on the mobile layout of the site.
 - medium: the customer has to wait but loses nothing. For example, they want a copy of an invoice they lost so they can check their spending. If a request could be high but the customer gives no reason, choose medium. For example, a request for an invoice with no reason given. Also choose medium when our company could gain something, such as a partnership or bulk purchase offer. A customer who asks where their package is, or says it has not arrived, is medium unless they say how long they have waited or describe a harm.
-- high: a late reply harms the customer. For example, they were charged more than once, they want to cancel because the package never arrived, or the product arrived broken or damaged. This includes requests with a time limit that would cause harm if missed, such as changing the address before the order ships.
+- high: a late reply harms the customer. For example, they were charged more than once, they want to cancel because the package never arrived, or the product arrived broken, damaged or past its expiry date. This includes requests with a time limit that would cause harm if missed, such as changing the address before the order ships.
 
 If you cannot determine the urgency for any reason, choose high and set needs_human to true.
 

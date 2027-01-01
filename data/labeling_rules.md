@@ -11,7 +11,7 @@ urgency için 3 değerimiz vardır. Urgency değerini belirlerken sorulacak en �
   Eğer bir istek potansiyel high olmasına rağmen müşteri gerekçe belirtmediyse medium olarak işaretlenir. Örneğin hiçbir gerekçe sunulmadan fatura istendi. Bunu yasal bir kullanım amacıyla isteseydi high olurdu ama belki de üstteki örnektekine benzer amaçla istedi. Gerekçe belirtilmediği için medium olarak işaretleriz.
   Müşterinin kaybı olmasa bile şirket için potansiyel bir kazanç varsa da medium'dur. Örneğin: iş birliği veya toplu alım teklifi.
   Kargosunu soran ya da ulaşmadığını söyleyen müşteri, ne kadar beklediğini veya bir mağduriyetini yazmadıysa urgency değeri medium.
-- Eğer müşteri verilen geç yanıttan dolayı herhangi bir mağduriyet yaşarsa high'dır. Örneğin: müşterinin kartından 1'den fazla ödeme alınması, kargonun ulaşmaması sebebiyle sipariş iptal talebi, kargonun/ürünün bozuk/kırık/hasarlı ulaşması.
+- Eğer müşteri verilen geç yanıttan dolayı herhangi bir mağduriyet yaşarsa high'dır. Örneğin: müşterinin kartından 1'den fazla ödeme alınması, kargonun ulaşmaması sebebiyle sipariş iptal talebi, kargonun/ürünün bozuk/kırık/hasarlı, son kullanma tarihi olan bir ürünün son kullanma tarihinin geçmiş şekilde ulaşması.
   Not: Süre kısıtı neticesinde mağduriyet yaratacak durumlar da high urgency'dir. Örneğin ürünün kargoya verilmesi öncesinde adres güncellemesinin yapılmasının istenmesi gibi bir durum eğer ürün kargoya verilene kadar çözülmezse mağduriyet yaratacaktır. Dolayısıyla high olmalıdır.
 
 ## needs_human değeri
